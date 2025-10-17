@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Погода з Кешуванням</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Прогноз погоди з кешуванням</h1>
+    </header>
+
+    <main>
+        <div id="weatherContainer" class="weather-container">
+            <p>Завантаження даних...</p>
+        </div>
+        
+        <p id="messageArea" class="message-area">
+            </p>
+
+        <div class="button-container">
+            <button id="refreshButton">Оновити прогноз</button>
+        </div>
+        
+        <p class="note">Примітка: Примусове оновлення також оновлює час у кеші.</p>
+    </main>
+
+</body>
+</html>
